@@ -1,0 +1,35 @@
+LOAN ELIGIBILITY CRITERIA
+
+General Eligibility
+Applicants must be at least 21 years of age at the time of application and
+not older than 65 years at the time of loan maturity. Applicants must be
+either salaried employees with a minimum of 1 year of continuous employment,
+or self-employed individuals with at least 2 years of business continuity.
+
+Minimum Credit Score Requirement
+A CIBIL score (or equivalent bureau score) of 650 or above is generally
+required for unsecured personal loans. Scores between 650 and 749 are
+considered "acceptable risk" and may attract a higher interest rate.
+Scores of 750 and above are considered "preferred risk" and are eligible
+for the best available interest rates. Applicants with a score below 650
+are typically declined unless a guarantor or collateral is provided.
+
+Income Requirements
+Salaried applicants must have a minimum net monthly income of INR 20,000
+in metro cities and INR 15,000 in non-metro locations. Self-employed
+applicants must show a minimum annual turnover as specified by the
+product category, verified through income tax returns of the last 2
+assessment years.
+
+Existing Debt Considerations
+An applicant's existing loan obligations, including running EMIs and
+credit card outstanding balances, are factored into the Fixed Obligation
+to Income Ratio (FOIR). The FOIR should not exceed 50% of net monthly
+income for salaried applicants and 40% for self-employed applicants,
+including the proposed new EMI.
+
+Co-applicants and Guarantors
+Applications with a co-applicant or guarantor may be considered even if
+the primary applicant does not independently meet the income or credit
+score threshold, subject to the co-applicant/guarantor meeting the
+eligibility criteria independently.

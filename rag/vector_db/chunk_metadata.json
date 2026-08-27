@@ -1,0 +1,86 @@
+[
+  {
+    "text": "LOAN ELIGIBILITY CRITERIA\n\nGeneral Eligibility\nApplicants must be at least 21 years of age at the time of application and\nnot older than 65 years at the time of loan maturity. Applicants must be\neither salaried employees with a minimum of 1 year of continuous employment,\nor self-employed individuals with at least 2 years of business continuity.",
+    "source": "C:\\Users\\jaitanwar\\Downloads\\credit-risk-ai (3)\\credit-risk-ai\\rag\\documents\\01_loan_eligibility_criteria.txt"
+  },
+  {
+    "text": "Minimum Credit Score Requirement\nA CIBIL score (or equivalent bureau score) of 650 or above is generally\nrequired for unsecured personal loans. Scores between 650 and 749 are\nconsidered \"acceptable risk\" and may attract a higher interest rate.\nScores of 750 and above are considered \"preferred risk\" and are eligible\nfor the best available interest rates. Applicants with a score below 650\nare typically declined unless a guarantor or collateral is provided.",
+    "source": "C:\\Users\\jaitanwar\\Downloads\\credit-risk-ai (3)\\credit-risk-ai\\rag\\documents\\01_loan_eligibility_criteria.txt"
+  },
+  {
+    "text": "Income Requirements\nSalaried applicants must have a minimum net monthly income of INR 20,000\nin metro cities and INR 15,000 in non-metro locations. Self-employed\napplicants must show a minimum annual turnover as specified by the\nproduct category, verified through income tax returns of the last 2\nassessment years.",
+    "source": "C:\\Users\\jaitanwar\\Downloads\\credit-risk-ai (3)\\credit-risk-ai\\rag\\documents\\01_loan_eligibility_criteria.txt"
+  },
+  {
+    "text": "Existing Debt Considerations\nAn applicant's existing loan obligations, including running EMIs and\ncredit card outstanding balances, are factored into the Fixed Obligation\nto Income Ratio (FOIR). The FOIR should not exceed 50% of net monthly\nincome for salaried applicants and 40% for self-employed applicants,\nincluding the proposed new EMI.",
+    "source": "C:\\Users\\jaitanwar\\Downloads\\credit-risk-ai (3)\\credit-risk-ai\\rag\\documents\\01_loan_eligibility_criteria.txt"
+  },
+  {
+    "text": "Co-applicants and Guarantors\nApplications with a co-applicant or guarantor may be considered even if\nthe primary applicant does not independently meet the income or credit\nscore threshold, subject to the co-applicant/guarantor meeting the\neligibility criteria independently.",
+    "source": "C:\\Users\\jaitanwar\\Downloads\\credit-risk-ai (3)\\credit-risk-ai\\rag\\documents\\01_loan_eligibility_criteria.txt"
+  },
+  {
+    "text": "REQUIRED DOCUMENTATION FOR LOAN APPLICATION\n\nIdentity and Address Proof\nApplicants must submit one government-issued photo identity document\n(such as a passport, Aadhaar card, voter ID, or driving license) and\none address proof document (utility bill, rental agreement, or Aadhaar\ncard if it carries the current address).",
+    "source": "C:\\Users\\jaitanwar\\Downloads\\credit-risk-ai (3)\\credit-risk-ai\\rag\\documents\\02_required_documents.txt"
+  },
+  {
+    "text": "Income Proof for Salaried Applicants\n- Last 3 months' salary slips\n- Last 6 months' bank statement showing salary credits\n- Form 16 or income tax return for the most recent assessment year\n- Employment certificate or offer letter confirming current employment",
+    "source": "C:\\Users\\jaitanwar\\Downloads\\credit-risk-ai (3)\\credit-risk-ai\\rag\\documents\\02_required_documents.txt"
+  },
+  {
+    "text": "Income Proof for Self-Employed Applicants\n- Income tax returns for the last 2 assessment years\n- Audited financial statements (profit and loss, balance sheet) if turnover\n  exceeds the audit threshold\n- Last 12 months' bank statement of the business account\n- Business registration certificate or GST registration, where applicable",
+    "source": "C:\\Users\\jaitanwar\\Downloads\\credit-risk-ai (3)\\credit-risk-ai\\rag\\documents\\02_required_documents.txt"
+  },
+  {
+    "text": "Photographs and Application Form\nTwo recent passport-size photographs and a duly signed loan application\nform are required at the time of submission.",
+    "source": "C:\\Users\\jaitanwar\\Downloads\\credit-risk-ai (3)\\credit-risk-ai\\rag\\documents\\02_required_documents.txt"
+  },
+  {
+    "text": "Additional Documents for Secured Loans\nFor loans secured against property or vehicle, original title deed,\nregistration certificate, or sale agreement must be submitted, along\nwith a valuation report from an approved valuer where applicable.",
+    "source": "C:\\Users\\jaitanwar\\Downloads\\credit-risk-ai (3)\\credit-risk-ai\\rag\\documents\\02_required_documents.txt"
+  },
+  {
+    "text": "Processing Timeline\nStandard processing time after submission of complete documentation is\n5-7 working days for personal loans and 10-15 working days for secured\nloans, subject to internal verification and credit checks.",
+    "source": "C:\\Users\\jaitanwar\\Downloads\\credit-risk-ai (3)\\credit-risk-ai\\rag\\documents\\02_required_documents.txt"
+  },
+  {
+    "text": "INTEREST RATES, FEES, AND CHARGES\n\nInterest Rate Structure\nInterest rates are determined based on the applicant's credit score band,\nloan tenure, and loan-to-value ratio (for secured loans). Rates for\npersonal loans typically range from 10.5% to 24% per annum. Secured loans\nsuch as those backed by property typically range from 8.5% to 12% per\nannum. Rates may be fixed or floating depending on the product chosen.",
+    "source": "C:\\Users\\jaitanwar\\Downloads\\credit-risk-ai (3)\\credit-risk-ai\\rag\\documents\\03_interest_rates_and_charges.txt"
+  },
+  {
+    "text": "Processing Fees\nA one-time processing fee of 1% to 2.5% of the sanctioned loan amount\n(subject to a minimum and maximum cap) is charged at disbursement. This\nfee is non-refundable once the loan is sanctioned, even if the applicant\nchooses to prepay or foreclose the loan later.",
+    "source": "C:\\Users\\jaitanwar\\Downloads\\credit-risk-ai (3)\\credit-risk-ai\\rag\\documents\\03_interest_rates_and_charges.txt"
+  },
+  {
+    "text": "Prepayment and Foreclosure Charges\nFloating-rate loans to individual borrowers generally do not attract\nprepayment or foreclosure charges, in line with regulatory guidance.\nFixed-rate loans may attract a foreclosure charge of up to 4% of the\noutstanding principal if closed before completion of 50% of the tenure.",
+    "source": "C:\\Users\\jaitanwar\\Downloads\\credit-risk-ai (3)\\credit-risk-ai\\rag\\documents\\03_interest_rates_and_charges.txt"
+  },
+  {
+    "text": "Late Payment and Default Charges\nA late payment fee is charged if an EMI is not paid by the due date,\ntypically 2% of the overdue EMI amount per month, subject to a minimum\nfee. Continued non-payment for 90 days or more classifies the account as\na Non-Performing Asset (NPA), which is reported to credit bureaus and may\ntrigger recovery proceedings as per the loan agreement.",
+    "source": "C:\\Users\\jaitanwar\\Downloads\\credit-risk-ai (3)\\credit-risk-ai\\rag\\documents\\03_interest_rates_and_charges.txt"
+  },
+  {
+    "text": "Other Charges\nCharges may also apply for duplicate statement requests, loan account\nclosure certificates, cheque bounce or ECS/NACH mandate failure, and\nswitching from floating to fixed rate (or vice versa). All applicable\ncharges are disclosed in the Key Fact Statement provided at the time of\nsanction.",
+    "source": "C:\\Users\\jaitanwar\\Downloads\\credit-risk-ai (3)\\credit-risk-ai\\rag\\documents\\03_interest_rates_and_charges.txt"
+  },
+  {
+    "text": "DEFAULT, RECOVERY, AND GRIEVANCE REDRESSAL\n\nClassification of Default\nAn account is classified as \"Special Mention Account\" (SMA) if an EMI\nremains unpaid between 1 and 89 days past the due date, with sub-categories\nSMA-0 (1-30 days), SMA-1 (31-60 days), and SMA-2 (61-89 days). An account\nis classified as a Non-Performing Asset (NPA) if the EMI remains unpaid\nfor 90 days or more.",
+    "source": "C:\\Users\\jaitanwar\\Downloads\\credit-risk-ai (3)\\credit-risk-ai\\rag\\documents\\04_default_and_grievance.txt"
+  },
+  {
+    "text": "Consequences of Default\nOnce an account is classified as NPA, the lender may report the default\nto credit information companies, which will negatively impact the\nborrower's credit score for a significant period. The lender may also\ninitiate recovery proceedings, which for secured loans can include\nrepossession of the pledged asset (such as a vehicle) or initiation of\nproceedings under applicable recovery laws for property-backed loans.",
+    "source": "C:\\Users\\jaitanwar\\Downloads\\credit-risk-ai (3)\\credit-risk-ai\\rag\\documents\\04_default_and_grievance.txt"
+  },
+  {
+    "text": "Restructuring and Settlement Options\nBorrowers facing genuine financial hardship may request loan restructuring,\nwhich can include tenure extension, temporary EMI reduction, or a\nmoratorium period, subject to the lender's internal policy and approval.\nOne-time settlement (OTS) may be offered in certain cases, though this is\ntypically reported to credit bureaus as \"settled\" rather than \"closed,\"\nwhich can still affect future creditworthiness.",
+    "source": "C:\\Users\\jaitanwar\\Downloads\\credit-risk-ai (3)\\credit-risk-ai\\rag\\documents\\04_default_and_grievance.txt"
+  },
+  {
+    "text": "Grievance Redressal\nBorrowers who are dissatisfied with a lending decision or the conduct of\nthe lender's staff may first approach the branch or lending institution's\ndesignated grievance redressal officer. If the complaint is not resolved\nwithin 30 days, or the borrower is unsatisfied with the resolution, the\nmatter may be escalated to the Banking Ombudsman scheme (for regulated\nentities) or the appropriate consumer grievance forum.",
+    "source": "C:\\Users\\jaitanwar\\Downloads\\credit-risk-ai (3)\\credit-risk-ai\\rag\\documents\\04_default_and_grievance.txt"
+  },
+  {
+    "text": "Right to a Reason for Rejection\nApplicants whose loan applications are declined are entitled to be\ninformed of the main reasons for rejection, in accordance with fair\nlending practice guidelines, so they may take corrective steps before\nreapplying.",
+    "source": "C:\\Users\\jaitanwar\\Downloads\\credit-risk-ai (3)\\credit-risk-ai\\rag\\documents\\04_default_and_grievance.txt"
+  }
+]

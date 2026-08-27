@@ -1,0 +1,38 @@
+DEFAULT, RECOVERY, AND GRIEVANCE REDRESSAL
+
+Classification of Default
+An account is classified as "Special Mention Account" (SMA) if an EMI
+remains unpaid between 1 and 89 days past the due date, with sub-categories
+SMA-0 (1-30 days), SMA-1 (31-60 days), and SMA-2 (61-89 days). An account
+is classified as a Non-Performing Asset (NPA) if the EMI remains unpaid
+for 90 days or more.
+
+Consequences of Default
+Once an account is classified as NPA, the lender may report the default
+to credit information companies, which will negatively impact the
+borrower's credit score for a significant period. The lender may also
+initiate recovery proceedings, which for secured loans can include
+repossession of the pledged asset (such as a vehicle) or initiation of
+proceedings under applicable recovery laws for property-backed loans.
+
+Restructuring and Settlement Options
+Borrowers facing genuine financial hardship may request loan restructuring,
+which can include tenure extension, temporary EMI reduction, or a
+moratorium period, subject to the lender's internal policy and approval.
+One-time settlement (OTS) may be offered in certain cases, though this is
+typically reported to credit bureaus as "settled" rather than "closed,"
+which can still affect future creditworthiness.
+
+Grievance Redressal
+Borrowers who are dissatisfied with a lending decision or the conduct of
+the lender's staff may first approach the branch or lending institution's
+designated grievance redressal officer. If the complaint is not resolved
+within 30 days, or the borrower is unsatisfied with the resolution, the
+matter may be escalated to the Banking Ombudsman scheme (for regulated
+entities) or the appropriate consumer grievance forum.
+
+Right to a Reason for Rejection
+Applicants whose loan applications are declined are entitled to be
+informed of the main reasons for rejection, in accordance with fair
+lending practice guidelines, so they may take corrective steps before
+reapplying.

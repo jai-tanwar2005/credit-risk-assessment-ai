@@ -1,0 +1,34 @@
+INTEREST RATES, FEES, AND CHARGES
+
+Interest Rate Structure
+Interest rates are determined based on the applicant's credit score band,
+loan tenure, and loan-to-value ratio (for secured loans). Rates for
+personal loans typically range from 10.5% to 24% per annum. Secured loans
+such as those backed by property typically range from 8.5% to 12% per
+annum. Rates may be fixed or floating depending on the product chosen.
+
+Processing Fees
+A one-time processing fee of 1% to 2.5% of the sanctioned loan amount
+(subject to a minimum and maximum cap) is charged at disbursement. This
+fee is non-refundable once the loan is sanctioned, even if the applicant
+chooses to prepay or foreclose the loan later.
+
+Prepayment and Foreclosure Charges
+Floating-rate loans to individual borrowers generally do not attract
+prepayment or foreclosure charges, in line with regulatory guidance.
+Fixed-rate loans may attract a foreclosure charge of up to 4% of the
+outstanding principal if closed before completion of 50% of the tenure.
+
+Late Payment and Default Charges
+A late payment fee is charged if an EMI is not paid by the due date,
+typically 2% of the overdue EMI amount per month, subject to a minimum
+fee. Continued non-payment for 90 days or more classifies the account as
+a Non-Performing Asset (NPA), which is reported to credit bureaus and may
+trigger recovery proceedings as per the loan agreement.
+
+Other Charges
+Charges may also apply for duplicate statement requests, loan account
+closure certificates, cheque bounce or ECS/NACH mandate failure, and
+switching from floating to fixed rate (or vice versa). All applicable
+charges are disclosed in the Key Fact Statement provided at the time of
+sanction.
